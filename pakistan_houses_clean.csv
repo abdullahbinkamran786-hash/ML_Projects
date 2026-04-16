@@ -1,0 +1,1051 @@
+property_type,price,location,city,baths,bedrooms,Total_Area
+House,11000000,Bahria Town,Lahore,3,3,1361.255
+House,8500000,Adiala Road,Rawalpindi,3,3,2722.51
+House,20000000,Eden Valley,Faisalabad,4,4,1905.757
+House,9300000,Bahria Town,Lahore,5,3,1361.255
+House,14000000,H-13,Islamabad,6,5,20418.825
+House,20000000,Peoples Colony No 1,Faisalabad,2,4,20418.825
+Flat,3550000,Bhara kahu,Islamabad,2,2,10617.789
+House,5700000,Makkah Garden,Faisalabad,4,3,816.7529999999999
+House,11700000,D-17,Islamabad,8,4,25319.343
+House,7000000,Banaras Colony,Rawalpindi,2,3,1905.757
+House,9000000,Samanabad Road,Faisalabad,4,7,1361.255
+House,6350000,Bahria Town Rawalpindi,Rawalpindi,2,2,1361.255
+Flat,10000000,G-11,Islamabad,2,3,13340.299
+House,5200000,Rabbani Colony,Faisalabad,4,3,6806.275
+House,10000000,Al Noor Garden,Faisalabad,4,3,19329.821
+Flat,11500000,Gulistan-e-Jauhar,Karachi,3,3,18240.817
+House,6500000,Muzaffar Colony,Faisalabad,1,2,1361.255
+House,9500000,Satiana Road,Faisalabad,5,5,1905.757
+Flat,12000000,Gulshan-e-Iqbal Town,Karachi,3,2,12795.797
+House,14000000,Gulshan Abad,Rawalpindi,5,6,2722.51
+House,22500000,Bahria Town,Lahore,6,5,2722.51
+House,32500000,Nazimabad,Karachi,2,2,14429.302999999998
+House,8500000,Bahria Town Karachi,Karachi,3,3,25591.594
+House,24000000,Bahria Town Rawalpindi,Rawalpindi,5,5,2722.51
+House,45000000,Chak 208 Road,Faisalabad,6,7,4356.016
+House,17000000,Zaraj Housing Scheme,Islamabad,5,4,2722.51
+House,6000000,Daroghewala,Lahore,3,3,1089.004
+House,8500000,Bani Gala,Islamabad,3,2,2178.008
+House,6500000,Highcourt Society,Lahore,4,3,1089.004
+Flat,3100000,G-15,Islamabad,2,2,8439.780999999999
+House,7000000,Ghauri Town,Islamabad,6,4,1089.004
+House,20000000,Askari,Lahore,5,3,2722.51
+House,10000000,Peoples Colony No 2,Faisalabad,3,3,2178.008
+House,5200000,Chakri Road,Rawalpindi,3,2,1361.255
+House,3500000,DHA Defence,Islamabad,2,2,1361.255
+House,15000000,Westridge,Rawalpindi,6,4,1361.255
+House,6000000,Samundari Road,Faisalabad,2,3,2722.51
+House,7800000,Airport Road,Lahore,4,3,1089.004
+House,12000000,North Karachi,Karachi,3,3,13068.048
+House,10000000,Bahria Town,Lahore,4,3,1361.255
+House,6500000,Khayaban-e-Sir Syed,Rawalpindi,2,2,816.7529999999999
+House,14000000,Bahria Town Rawalpindi,Rawalpindi,5,5,1905.757
+House,47500000,Bahria Town Rawalpindi,Rawalpindi,6,5,5445.0
+House,25000000,Bahria Town Rawalpindi,Rawalpindi,6,6,3811.514
+House,40000000,G-13,Islamabad,6,6,3811.514
+House,30000000,G-15,Islamabad,9,9,3267.012
+House,35000000,Naval Anchorage,Islamabad,9,9,5445.0
+House,20000000,Satiana Road,Faisalabad,5,4,2722.51
+Flat,15000000,Kashmir Road,Karachi,2,2,11979.043999999998
+Flat,6500000,DHA Defence,Karachi,2,2,1089.004
+House,8700000,University Road,Karachi,2,2,1361.255
+House,11500000,Pak Arab Housing Society,Lahore,3,3,1361.255
+House,8000000,Gulshan Abad,Rawalpindi,4,3,2178.008
+Flat,40000000,Cantt,Karachi,3,3,29130.857
+House,8500000,GT Road,Lahore,4,3,1089.004
+House,19000000,Satiana Road,Faisalabad,2,4,2722.51
+House,28000000,G-13,Islamabad,5,5,2178.008
+House,3700000,DHA Defence,Islamabad,2,2,1361.255
+House,15000000,Gulshan e Madina,Faisalabad,7,5,1905.757
+Flat,22000000,DHA Defence,Karachi,3,3,2178.008
+House,102500000,Jamshed Town,Karachi,9,8,47916.17599999999
+House,2000000,Madina Town,Faisalabad,1,3,6806.275
+House,3700000,Amin Town,Faisalabad,2,2,816.7529999999999
+House,2700000,Jhumra Road,Faisalabad,2,2,9528.785
+House,13000000,Bani Gala,Islamabad,5,4,2722.51
+House,14500000,Bahria Town Karachi,Karachi,3,3,1633.506
+House,15500000,Dhok Kashmirian,Rawalpindi,6,6,1361.255
+House,18000000,Bahria Town Karachi,Karachi,3,3,2178.008
+Lower Portion,7500000,Federal B Area,Karachi,2,2,1089.004
+House,4800000,Sahianwala,Faisalabad,2,3,10073.286999999998
+House,6500000,Peer Meher Ali Shah Town,Rawalpindi,3,5,1361.255
+House,9500000,Adiala Road,Rawalpindi,4,4,2178.008
+House,17500000,Bahria Town,Lahore,5,5,2722.51
+House,22500000,Bahria Town Rawalpindi,Rawalpindi,7,5,2722.51
+House,6200000,Green Town,Faisalabad,5,4,1361.255
+House,25000000,Gulberg,Lahore,5,6,1361.255
+Flat,5500000,Scheme 33,Karachi,2,2,11979.043999999998
+House,55000000,DHA Defence,Lahore,6,5,5445.0
+House,26000000,Scheme 33,Karachi,6,6,2178.008
+House,8000000,Samundari Road,Faisalabad,3,4,816.7529999999999
+House,27500000,9th Avenue,Islamabad,4,4,1905.757
+Flat,5136000,Northern Bypass,Karachi,4,3,19329.821
+House,21500000,Bahria Orchard,Lahore,4,4,5445.0
+House,11000000,Bahria Town,Lahore,4,3,1361.255
+House,22500000,State Life Housing Society,Lahore,6,5,2994.7609999999995
+House,8000000,Lalazaar Garden,Lahore,3,3,816.7529999999999
+House,7500000,Bin Qasim Town,Karachi,7,7,2722.51
+House,7200000,Scheme 33,Karachi,1,1,6534.023999999999
+House,6700000,Johar Town,Lahore,3,3,816.7529999999999
+House,7500000,Bani Gala,Islamabad,4,4,1361.255
+House,18200000,G-10,Islamabad,4,4,17968.566
+House,10500000,Bahria Town Rawalpindi,Rawalpindi,4,3,1361.255
+House,15000000,Bhara kahu,Islamabad,7,7,2994.7609999999995
+Flat,6900000,E-11,Islamabad,3,3,29130.857
+House,5600000,Ismail Valley,Faisalabad,3,3,816.7529999999999
+House,31000000,Satellite Town,Rawalpindi,6,6,2722.51
+House,4500000,Adiala Road,Rawalpindi,2,2,1361.255
+House,7000000,Kaleem Shaheed Colony No 1,Faisalabad,3,5,816.7529999999999
+House,14500000,Tariq Gardens,Lahore,3,3,1361.255
+House,5000000,Islamia Park,Faisalabad,5,4,816.7529999999999
+House,14000000,CBR Town,Islamabad,4,4,1905.757
+House,6000000,Chatha Bakhtawar,Islamabad,3,2,1361.255
+House,16500000,Gulraiz Housing Scheme,Rawalpindi,6,6,2450.259
+House,11500000,Imran Road,Faisalabad,3,4,3267.012
+Flat,25000000,F-11,Islamabad,3,3,33214.622
+House,37500000,G-11,Islamabad,5,5,1905.757
+Flat,6815000,Bahria Town Karachi,Karachi,2,2,13884.801
+House,25000000,Pakistan Town,Islamabad,10,10,2722.51
+House,16000000,D-17,Islamabad,4,4,2178.008
+House,37500000,Sitara Sapna City,Faisalabad,5,4,2722.51
+Flat,9500000,Gulistan-e-Jauhar,Karachi,2,2,13884.801
+Upper Portion,6200000,Nazimabad,Karachi,3,3,13340.299
+House,20000000,G-9,Islamabad,3,3,1361.255
+House,5300000,Khayaban-e-Amin,Lahore,2,3,1361.255
+House,30000000,Bahria Town Rawalpindi,Rawalpindi,7,6,5445.0
+House,19500000,Bahria Town Rawalpindi,Rawalpindi,4,5,2722.51
+Flat,4000000,Gulistan-e-Jauhar,Karachi,2,2,11434.542
+House,5800000,Adiala Road,Rawalpindi,3,2,1361.255
+House,4800000,Dhoke Khabba,Rawalpindi,1,2,10345.538
+Flat,9600000,Gulistan-e-Jauhar,Karachi,2,2,1089.004
+House,6000000,Rehman City - Phase 4,Lahore,6,6,1361.255
+House,16000000,Satiana Road,Faisalabad,4,6,2722.51
+House,30000000,Peoples Colony No 2,Faisalabad,6,6,2994.7609999999995
+Flat,20000000,DHA Defence,Karachi,3,3,20691.076
+House,36000000,G-13,Islamabad,6,5,29675.359
+Flat,11500000,DHA Defence,Karachi,3,3,1089.004
+Flat,11000000,Bahria Town,Islamabad,3,3,22324.582
+House,11000000,Bismillah Housing Scheme,Lahore,6,5,1633.506
+House,15000000,Pakistan Town,Islamabad,5,5,2722.51
+Flat,3600000,Bahria Town Rawalpindi,Rawalpindi,1,2,1089.004
+House,8400000,Shahdara,Lahore,4,4,816.7529999999999
+House,72500000,F-11,Islamabad,5,5,5445.0
+Flat,19500000,Cantt,Karachi,4,4,37570.638
+House,40000000,DHA Defence,Lahore,6,5,5445.0
+House,15000000,Partab Nagar,Faisalabad,9,9,1905.757
+House,25000000,DHA Defence,Islamabad,4,3,2994.7609999999995
+House,110000000,Jamshed Town,Karachi,1,9,5445.0
+House,2200000,Chakri Road,Rawalpindi,2,2,816.7529999999999
+House,38500000,DHA Defence,Islamabad,6,5,5445.0
+House,13500000,Gulzar-e-Quaid Housing Society,Rawalpindi,4,4,2722.51
+House,28000000,Bahria Town,Islamabad,5,4,2722.51
+House,28000000,Bahria Town,Islamabad,5,4,2722.51
+House,22500000,Divine Gardens,Lahore,5,4,3267.012
+Flat,49000000,F-11,Islamabad,4,4,48460.67799999999
+House,13500000,Bahria Town Karachi,Karachi,3,3,2178.008
+House,26000000,CBR Town,Islamabad,7,6,3811.514
+House,20000000,Sheikh Colony,Faisalabad,4,3,2722.51
+House,8000000,Lake City,Lahore,3,3,1361.255
+Flat,5300000,DHA Defence,Karachi,2,2,544.502
+House,35000000,Scheme 33,Karachi,6,6,26136.096
+House,4000000,Faisalabad Sangla Hill Road,Faisalabad,1,2,1361.255
+House,8800000,Allama Iqbal Town,Lahore,2,3,8712.032
+Flat,2350000,Khayaban-e-Amin,Lahore,2,2,1361.255
+Flat,17000000,Gulistan-e-Jauhar,Karachi,3,3,20691.076
+House,110300000,DHA Defence,Lahore,5,6,10890.0
+Flat,31500000,DHA Defence,Karachi,3,3,2722.51
+House,8500000,Khayaban Colony 2,Faisalabad,5,4,1361.255
+House,7500000,Bangash Colony,Rawalpindi,5,10,816.7529999999999
+House,4800000,Adiala Road,Rawalpindi,3,3,1361.255
+House,7000000,Dhudi Wala,Faisalabad,3,2,1361.255
+House,3400000,Millat Road,Faisalabad,4,3,6806.275
+House,13500000,Khayaban Colony,Faisalabad,4,5,2722.51
+House,11500000,Bhara kahu,Islamabad,5,5,2178.008
+House,2500000,Others,Faisalabad,1,3,816.7529999999999
+House,12200000,Bahria Town,Lahore,3,3,1361.255
+House,4000000,Chibban,Faisalabad,2,4,816.7529999999999
+House,5500000,Adiala Road,Rawalpindi,2,2,1361.255
+House,18200000,Bahria Orchard,Lahore,4,4,5445.0
+House,7000000,Ghulam Mohammad Abad,Faisalabad,2,5,1361.255
+Flat,3100000,Gadap Town,Karachi,2,2,11434.542
+House,5500000,Civil Lines,Faisalabad,2,3,816.7529999999999
+House,7000000,College Road,Lahore,4,3,816.7529999999999
+House,65000000,DHA Defence,Karachi,5,4,3267.012
+House,15000000,Samanabad,Faisalabad,3,6,9528.785
+House,11000000,Four Season Housing,Faisalabad,4,3,1361.255
+House,7500000,Jaranwala,Faisalabad,2,5,2722.51
+House,41500000,DHA Defence,Lahore,6,5,5445.0
+House,75000000,Gulistan-e-Jauhar,Karachi,8,6,4356.016
+Flat,7800000,Gulistan-e-Jauhar,Karachi,2,2,11434.542
+House,17500000,Sant Nagar,Lahore,4,4,14157.052
+House,3500000,Bakar Mandi Road,Faisalabad,1,2,544.502
+House,12500000,Air Avenue City,Faisalabad,7,8,1361.255
+House,24000000,Bahria Town Rawalpindi,Rawalpindi,6,5,2722.51
+House,12500000,Liaquatabad,Karachi,2,3,9801.036
+Flat,12500000,Jamshed Town,Karachi,3,3,2178.008
+House,1800000,Batapur,Lahore,1,1,816.7529999999999
+House,28500000,G-8,Islamabad,5,4,18240.817
+House,14000000,Gulshan Abad,Rawalpindi,5,5,2722.51
+House,55000000,I-8,Islamabad,6,6,2994.7609999999995
+House,45000000,DHA Defence,Islamabad,6,6,5445.0
+House,14000000,Central Park Housing Scheme,Lahore,6,6,2722.51
+House,3600000,DHA Defence,Islamabad,2,2,1361.255
+House,24800000,F-15,Islamabad,5,5,2722.51
+Flat,3500000,North Nazimabad,Karachi,1,2,7350.776999999999
+House,13000000,Chatha Bakhtawar,Islamabad,7,7,2722.51
+House,8300000,Al Rehman Garden,Lahore,4,4,1361.255
+House,7500000,Al Faisal Town,Lahore,4,4,8712.032
+House,36500000,Gulberg,Lahore,4,4,3811.514
+House,30000000,DHA Defence,Lahore,5,4,2722.51
+House,7900000,Lalazar,Lahore,3,3,816.7529999999999
+House,5600000,Nishtar Colony,Lahore,3,3,816.7529999999999
+House,27900000,Scheme 33,Karachi,6,6,26136.096
+House,7500000,Karachi Motorway,Karachi,2,2,13068.048
+House,11000000,Gobind Pura,Faisalabad,4,6,1361.255
+House,5400000,Al Rehman Garden,Lahore,3,3,1089.004
+House,11200000,Gulraiz Housing Scheme,Rawalpindi,4,4,1361.255
+House,5500000,Samundari Road,Faisalabad,1,6,2722.51
+House,42000000,Madina Town,Faisalabad,5,4,5445.0
+House,8000000,Nazimabad,Faisalabad,2,2,1089.004
+House,17500000,G-13,Islamabad,4,4,11979.043999999998
+House,16000000,Kehkishan Colony No 1,Faisalabad,3,5,5445.0
+Flat,4800000,Gadap Town,Karachi,2,2,10345.538
+House,21000000,Samanabad,Faisalabad,3,6,1905.757
+House,9500000,Satiana Road,Faisalabad,5,4,1361.255
+House,6500000,Jameel Town,Faisalabad,2,3,1361.255
+Flat,8400000,G-13,Islamabad,3,3,24774.841
+House,28000000,Madina Town,Faisalabad,6,5,2722.51
+House,30000000,Satellite Town,Rawalpindi,6,6,1905.757
+House,7000000,Ghauri Town,Islamabad,3,2,1361.255
+House,66000000,Cantt,Karachi,5,5,5445.0
+House,9800000,Nisar Colony,Faisalabad,2,4,1089.004
+House,46500000,Bahria Town Rawalpindi,Rawalpindi,5,5,5445.0
+Upper Portion,6500000,Nazimabad,Karachi,3,3,12251.294999999998
+House,8000000,Gulistan Colony No 1,Faisalabad,3,3,1361.255
+House,13500000,Defence Road,Lahore,4,4,1361.255
+Flat,4000000,Gulistan-e-Jauhar,Karachi,2,2,8439.780999999999
+House,14000000,Range Road,Rawalpindi,8,6,2178.008
+House,4500000,Gulistan Colony No 1,Faisalabad,2,2,816.7529999999999
+House,15500000,Bahria Town,Lahore,4,4,2722.51
+House,12000000,Izmir Town,Lahore,4,4,1361.255
+House,13000000,DHA Defence,Lahore,4,3,1361.255
+House,27000000,BOR - Board of Revenue Housing Society,Lahore,6,5,2722.51
+House,4000000,Korangi,Karachi,2,3,6534.023999999999
+House,12000000,Izmir Town,Lahore,5,3,1361.255
+House,11000000,PAEC Employees Cooperative Housing Society,Islamabad,6,4,1905.757
+House,16000000,Chaklala Scheme,Rawalpindi,4,6,2178.008
+House,32000000,G-13,Islamabad,7,6,2722.51
+House,4100000,Kareem City,Faisalabad,4,4,6806.275
+House,20000000,DHA Defence,Lahore,5,4,2722.51
+House,26500000,Bahria Town Rawalpindi,Rawalpindi,6,5,2722.51
+Flat,6000000,North Karachi,Karachi,2,4,11434.542
+Flat,9500000,Garden West,Karachi,3,2,10345.538
+House,7000000,Tench Bhata,Rawalpindi,5,4,14973.804999999998
+House,4500000,Manawan,Lahore,2,2,9528.785
+House,17500000,Satiana Road,Faisalabad,6,6,2722.51
+Flat,7000000,Bahria Town Rawalpindi,Rawalpindi,2,2,13340.299
+House,56000000,DHA Defence,Lahore,6,5,5445.0
+Flat,7000000,Shalimar Town,Lahore,2,2,1089.004
+House,20000000,Bahria Town Karachi,Karachi,3,3,2178.008
+House,43500000,Bahria Town,Lahore,6,6,5445.0
+House,3000000,Misryal Road,Rawalpindi,2,4,7350.776999999999
+House,17500000,State Life Housing Society,Lahore,5,4,2722.51
+House,10500000,Bahria Town Rawalpindi,Rawalpindi,4,3,1361.255
+House,15000000,Satiana Road,Faisalabad,5,5,2722.51
+House,22200000,Bahria Orchard,Lahore,3,4,5445.0
+House,12000000,Bahria Town Rawalpindi,Rawalpindi,6,5,1905.757
+House,23000000,CBR Town,Islamabad,7,8,3267.012
+House,24000000,DHA Defence,Lahore,5,4,2722.51
+House,19000000,Bahria Town Rawalpindi,Rawalpindi,6,5,2722.51
+House,18000000,Bahria Town,Lahore,5,5,2722.51
+House,2500000,Narwala Road,Faisalabad,1,2,6806.275
+House,4500000,Mansoorabad,Faisalabad,1,2,9528.785
+House,14400000,G-13,Islamabad,5,4,11979.043999999998
+House,11500000,Soan Garden,Islamabad,6,4,1633.506
+House,55000000,DHA Defence,Lahore,6,5,5445.0
+House,3000000,Sarwar Town,Lahore,2,2,1633.506
+House,18500000,Bahria Town Rawalpindi,Rawalpindi,5,5,2722.51
+House,6500000,Gadap Town,Karachi,2,4,9256.534
+Flat,12500000,NFC 1,Lahore,2,2,1905.757
+House,9000000,Citi Housing Society,Faisalabad,4,3,1361.255
+House,6500000,Mansoorabad,Faisalabad,3,2,1089.004
+House,8500000,Soan Garden,Islamabad,3,2,1633.506
+House,8000000,Adiala Road,Rawalpindi,6,6,1361.255
+Flat,4000000,University Road,Karachi,2,2,9801.036
+House,6300000,Manawan,Lahore,4,4,1361.255
+House,5500000,Rail View Housing Society,Rawalpindi,3,2,1361.255
+House,15500000,Bahria Town Rawalpindi,Rawalpindi,5,5,1905.757
+House,8500000,GT Road,Lahore,4,3,1361.255
+House,12000000,DHA 11 Rahbar,Lahore,3,3,1361.255
+House,11500000,Satiana Road,Faisalabad,5,5,14429.302999999998
+House,40000000,Wapda City,Faisalabad,8,6,5445.0
+House,12500000,Peoples Colony No 2,Faisalabad,2,2,816.7529999999999
+House,13000000,Eden Valley,Faisalabad,6,5,1905.757
+House,3700000,Scheme 33,Karachi,3,2,13068.048
+House,9900000,Multan Road,Lahore,3,6,1089.004
+House,7500000,Samundari Road,Faisalabad,2,2,1361.255
+House,26000000,DHA Defence,Lahore,5,4,2722.51
+House,4800000,Ghauri Town,Islamabad,2,2,1089.004
+House,3500000,Thanda Pani,Islamabad,2,3,816.7529999999999
+Flat,7600000,DHA Defence,Islamabad,3,3,18240.817
+House,7300000,Adiala Road,Rawalpindi,3,2,13068.048
+House,8400000,Sabzazar Scheme,Lahore,4,3,9528.785
+House,35000000,Bani Gala,Islamabad,6,6,5445.0
+House,7500000,Janjua Town,Rawalpindi,3,3,1905.757
+House,7800000,Jaranwala,Faisalabad,6,4,1633.506
+House,14500000,Bahria Town,Lahore,6,5,2178.008
+House,6000000,Ghauri Town,Islamabad,4,3,816.7529999999999
+House,28000000,Bahria Town,Islamabad,5,4,2722.51
+Flat,3650000,North Nazimabad,Karachi,2,2,10345.538
+House,15800000,G-13,Islamabad,5,3,1089.004
+House,3900000,Four Season Housing,Faisalabad,2,2,816.7529999999999
+House,23000000,Officers Colony,Faisalabad,6,5,2722.51
+House,16500000,Canal Road,Faisalabad,5,4,1905.757
+House,6000000,Chak Bahga,Faisalabad,2,1,2722.51
+House,3800000,Satellite Town,Faisalabad,2,3,544.502
+Flat,7500000,Defence View Society,Karachi,2,2,7895.278999999999
+House,34000000,Divine Gardens,Lahore,7,6,3811.514
+House,6500000,Ghauri Town,Islamabad,3,2,1361.255
+House,6000000,Rabbani Colony,Faisalabad,4,3,1089.004
+House,5200000,H-13,Islamabad,3,3,10617.789
+House,6800000,H-13,Islamabad,4,3,1361.255
+House,30000000,Bahria Town Rawalpindi,Rawalpindi,4,4,3811.514
+House,21000000,Gulraiz Housing Scheme,Rawalpindi,4,4,4356.016
+House,7800000,Green Town,Faisalabad,3,3,1905.757
+Flat,15000000,Cantt,Karachi,3,3,22869.084
+House,125000000,Model Town,Lahore,5,5,10890.0
+House,21000000,PIA Housing Scheme,Lahore,6,5,2722.51
+House,6000000,Millat Town,Faisalabad,3,3,1361.255
+House,55000000,Madina Town,Faisalabad,5,5,5445.0
+House,3500000,Al Rehman Garden,Lahore,2,2,1089.004
+House,4500000,Satiana Road,Faisalabad,3,3,6806.275
+Flat,16000000,Federal B Area,Karachi,3,3,16879.561999999998
+House,43000000,Bahria Town Rawalpindi,Rawalpindi,8,6,5445.0
+House,30000000,DHA Defence,Islamabad,6,6,4900.518
+House,57500000,Cantt,Rawalpindi,5,5,5445.0
+House,32500000,DHA Defence,Lahore,6,5,5445.0
+House,27500000,Faisal Town,Lahore,5,4,2722.51
+House,19500000,Afshan Colony,Rawalpindi,7,5,2722.51
+Flat,9700000,Bahria Town Rawalpindi,Rawalpindi,2,2,1633.506
+House,50000000,E-11,Islamabad,6,6,4900.518
+House,7800000,Gulistan-e-Jauhar,Karachi,2,2,13068.048
+House,25500000,Bahria Town,Islamabad,6,5,2722.51
+House,15000000,Bahria Town Rawalpindi,Rawalpindi,5,4,1905.757
+Flat,3250000,B-17,Islamabad,2,2,8984.283
+House,8000000,Garden Colony,Faisalabad,4,3,1361.255
+House,4500000,Narwala Road,Faisalabad,1,2,1089.004
+House,40000000,Khayaban-e-Sir Syed,Rawalpindi,6,7,1905.757
+House,29000000,DHA Defence,Lahore,4,4,2722.51
+House,9000000,Multan Road,Lahore,4,4,1633.506
+House,22500000,Eden Avenue Extension,Lahore,5,4,2722.51
+Flat,3500000,Bahria Town Rawalpindi,Rawalpindi,1,1,9256.534
+House,3000000,Dhudi Wala,Faisalabad,3,4,816.7529999999999
+House,25000000,Canal Road,Faisalabad,5,5,2722.51
+House,22500000,Paragon City,Lahore,5,4,2722.51
+House,85000000,Gulshan-e-Iqbal Town,Karachi,7,7,5445.0
+House,11600000,Bahria Town,Lahore,5,3,1361.255
+Flat,8500000,Garden West,Karachi,3,3,15790.558
+House,11500000,Ghauri Town,Islamabad,6,5,1361.255
+House,13100000,Bahria Town Karachi,Karachi,3,3,2178.008
+House,12000000,Muslim Town,Faisalabad,6,5,22869.084
+House,7500000,Qasim Abad,Faisalabad,3,5,544.502
+House,6500000,Ghulam Mohammad Abad,Faisalabad,3,4,9528.785
+House,42500000,Bahria Town Rawalpindi,Rawalpindi,6,5,5445.0
+House,5900000,Gatwala Chowk,Faisalabad,2,3,23958.088
+House,8000000,Gulshan Abad,Rawalpindi,3,3,2722.51
+Flat,6500000,G-10,Islamabad,2,2,1089.004
+House,11500000,Multi Residencia & Orchards,Islamabad,4,6,2178.008
+House,11000000,Green Town,Lahore,6,4,1361.255
+House,10000000,Four Season Housing,Faisalabad,6,5,1361.255
+House,11000000,Park View Villas,Lahore,3,3,1361.255
+House,4200000,Immad Garden Housing Scheme,Lahore,3,3,816.7529999999999
+House,13500000,Bahria Town Rawalpindi,Rawalpindi,6,4,1905.757
+House,17500000,Stadium Road,Rawalpindi,5,8,2178.008
+House,27000000,North Karachi,Karachi,4,4,13068.048
+House,5200000,Gatwala Park Road,Faisalabad,4,4,1905.757
+Flat,17500000,Shaheed Millat Road,Karachi,2,4,11434.542
+House,13500000,Bahria Town Rawalpindi,Rawalpindi,6,4,1905.757
+Flat,4800000,Bahria Town Karachi,Karachi,2,2,8984.283
+House,14500000,Chaklala Scheme,Rawalpindi,4,5,2722.51
+House,22500000,Jhang Road,Faisalabad,5,7,2722.51
+House,30000000,Amir Town,Faisalabad,6,7,39476.395
+House,7000000,Ali Garden,Faisalabad,4,3,816.7529999999999
+House,24900000,Bahria Town Rawalpindi,Rawalpindi,6,5,2722.51
+Flat,10800000,North Nazimabad,Karachi,2,2,15790.558
+House,39000000,DHA Defence,Islamabad,6,6,5445.0
+House,7000000,Jubilee Town,Lahore,3,3,816.7529999999999
+House,8500000,Eden Valley,Faisalabad,3,3,1361.255
+House,12500000,Sadiqa Abad,Rawalpindi,3,3,1361.255
+House,24500000,Abdalians Cooperative Housing Society,Lahore,5,5,2722.51
+House,3200000,Dhok Sayedan Road,Rawalpindi,3,3,1089.004
+Flat,19000000,G-15,Islamabad,6,4,45193.666
+House,80000000,F-10,Islamabad,5,5,5445.0
+House,15000000,Bahria Town,Lahore,7,5,2722.51
+House,49500000,Shadman Colony,Faisalabad,6,4,5445.0
+House,20000000,Eden Valley,Faisalabad,6,4,1905.757
+House,29000000,Peoples Colony No 1,Faisalabad,7,6,2450.259
+House,18000000,Scheme 33,Karachi,6,6,13068.048
+House,10500000,Ghauri Town,Islamabad,3,2,1905.757
+House,11500000,Eden Valley,Faisalabad,3,3,1361.255
+House,5500000,Ghauri Town,Islamabad,3,2,1089.004
+House,3500000,Burj Mandi,Faisalabad,1,4,2178.008
+House,2800000,Aashiana Road,Lahore,2,1,544.502
+House,16000000,Shahbaz Town,Faisalabad,5,4,1905.757
+House,11000000,Bahria Town Rawalpindi,Rawalpindi,5,4,1361.255
+House,5500000,D Type Colony,Faisalabad,2,2,1361.255
+Lower Portion,6500000,Federal B Area,Karachi,3,3,13068.048
+House,24000000,Media Town,Rawalpindi,7,6,33759.124
+Flat,10000000,G-15,Islamabad,3,3,18785.319
+House,4500000,Adiala Road,Rawalpindi,2,2,1089.004
+House,41500000,DHA Defence,Lahore,6,5,5445.0
+House,9500000,Township,Lahore,4,3,1361.255
+House,16000000,Gulraiz Housing Scheme,Rawalpindi,5,5,2722.51
+House,5500000,Nawaban Wala,Faisalabad,4,4,1089.004
+House,11900000,Bankers Co-operative Housing Society,Lahore,3,3,1633.506
+Flat,9300000,DHA Defence,Karachi,2,2,1089.004
+House,55000000,Gulistan-e-Jauhar,Karachi,6,6,4356.016
+House,5500000,Tench Bhata,Rawalpindi,3,3,1089.004
+House,16500000,I-10,Islamabad,1,2,544.502
+Flat,13700000,H-13,Islamabad,3,2,21507.829
+House,26000000,Media Town,Rawalpindi,6,6,3267.012
+House,9000000,Eden Gardens,Faisalabad,3,3,1361.255
+House,9000000,Wapda City,Faisalabad,4,4,1361.255
+Flat,23000000,Clifton,Karachi,3,3,2178.008
+Flat,6500000,Gulberg,Islamabad,2,1,9528.785
+Flat,6100000,Bahria Town Karachi,Karachi,2,2,11434.542
+Flat,5535000,G-13,Islamabad,2,2,1633.506
+House,5500000,Sabzazar Scheme,Lahore,4,3,816.7529999999999
+House,7600000,Bismillah Housing Scheme,Lahore,3,3,1089.004
+House,7500000,Sadiqabad,Rawalpindi,1,2,1089.004
+Flat,7000000,Gulistan-e-Jauhar,Karachi,3,3,1633.506
+House,34000000,D-12,Islamabad,7,7,2994.7609999999995
+House,15000000,Bahria Town,Lahore,4,4,2994.7609999999995
+House,28500000,DHA Defence,Islamabad,6,5,2722.51
+House,26500000,State Life Housing Society,Lahore,5,4,4083.765
+House,5850000,Bahria Town Rawalpindi,Rawalpindi,2,2,1361.255
+House,7500000,Zaitoon - New Lahore City,Lahore,4,3,1361.255
+House,22500000,I-10,Islamabad,6,6,1361.255
+House,10900000,Bahria Town Karachi,Karachi,3,3,16607.310999999998
+Upper Portion,17500000,North Nazimabad,Karachi,3,3,2450.259
+House,3600000,Gadap Town,Karachi,6,6,9256.534
+House,53500000,DHA Defence,Islamabad,6,6,5445.0
+House,14400000,Bahria Town Karachi,Karachi,3,3,2178.008
+House,25000000,Bahria Town Rawalpindi,Rawalpindi,5,5,2722.51
+House,9550000,B-17,Islamabad,6,5,1361.255
+House,29000000,Raja Akhtar Road,Islamabad,6,9,5445.0
+House,3800000,Dhamyal Road,Rawalpindi,4,3,2178.008
+House,15500000,Ghauri Town,Islamabad,6,7,1905.757
+Flat,10000000,Gulistan-e-Jauhar,Karachi,2,4,1361.255
+House,4000000,Chakri Road,Rawalpindi,3,2,1361.255
+House,7500000,New Green Town,Faisalabad,1,3,1361.255
+Upper Portion,2200000,Liaquatabad,Karachi,1,1,4900.518
+House,31900000,G-15,Islamabad,6,6,3811.514
+House,25000000,Kashmir Road,Faisalabad,6,5,4356.016
+House,6500000,DHA Defence,Islamabad,3,3,2178.008
+House,22500000,Naval Anchorage,Islamabad,5,5,3811.514
+House,56000000,DHA Defence,Islamabad,7,5,5445.0
+House,6000000,Adiala Road,Rawalpindi,2,2,3539.263
+House,3200000,Nishatabad,Faisalabad,1,4,8984.283
+House,150000000,DHA Defence,Karachi,7,6,5445.0
+Flat,7000000,Baloch Colony,Karachi,2,4,19602.072
+House,15500000,CBR Town,Islamabad,4,4,1905.757
+House,9800000,Bahria Town Rawalpindi,Rawalpindi,3,3,2178.008
+House,24000000,Eden Valley,Faisalabad,7,6,2722.51
+House,36000000,Gulberg,Lahore,4,4,3811.514
+House,40000000,Bahria Town,Islamabad,7,6,5445.0
+House,140000000,DHA Defence,Karachi,7,6,10890.0
+House,65000000,Gulberg,Lahore,7,6,5445.0
+House,16500000,DHA Defence,Lahore,4,3,2722.51
+House,8000000,Cantt,Lahore,7,7,1361.255
+House,9000000,Palm City,Rawalpindi,4,6,1633.506
+Flat,12000000,I-8,Islamabad,3,3,15518.307
+Flat,35000000,Clifton,Karachi,4,4,18240.817
+House,20000000,Bahria Town Karachi,Karachi,3,3,2178.008
+House,8500000,Gulshan Abad,Rawalpindi,2,3,2722.51
+House,10000000,Satiana Road,Faisalabad,6,5,1361.255
+House,31400000,National Police Foundation O-9,Islamabad,10,9,5445.0
+House,25000000,Bahria Town,Islamabad,5,4,2722.51
+House,5500000,Range Road,Rawalpindi,3,2,1089.004
+Flat,4200000,F-17,Islamabad,2,2,1089.004
+House,25000000,Tulsa Road,Rawalpindi,4,4,2722.51
+House,5500000,Ghauri Town,Islamabad,2,2,1361.255
+House,6500000,Gulistan Colony No 1,Faisalabad,4,6,1361.255
+Flat,3480000,Bahria Town Rawalpindi,Rawalpindi,1,1,6534.023999999999
+House,28000000,Dhok Paracha,Rawalpindi,4,3,2722.51
+House,2500000,Narwala Road,Faisalabad,1,2,6806.275
+Flat,2250000,Gadap Town,Karachi,1,1,6534.023999999999
+House,27500000,Lasani Garden,Faisalabad,5,7,3267.012
+House,6200000,DHA Defence,Islamabad,4,3,2178.008
+House,6500000,Suhail Abad,Faisalabad,2,7,1361.255
+House,18000000,Santpura,Faisalabad,6,6,1361.255
+Flat,3200000,North Karachi,Karachi,2,2,11434.542
+House,23500000,Bahria Town Rawalpindi,Rawalpindi,6,5,2722.51
+Flat,6000000,DHA Defence,Karachi,2,2,8439.780999999999
+House,26000000,Gulistan-e-Jauhar,Karachi,2,3,3267.012
+House,4800000,Samanabad,Lahore,3,3,544.502
+House,30000000,G-11,Islamabad,5,5,1905.757
+House,19000000,Johar Town,Lahore,6,5,2722.51
+House,13300000,Bahria Town Karachi,Karachi,3,3,2178.008
+Flat,1460000,Bahria Town Karachi,Karachi,1,1,7350.776999999999
+House,5800000,Bahria Town Rawalpindi,Rawalpindi,2,2,1361.255
+House,15000000,Mehmoodabad,Karachi,8,8,13068.048
+House,9000000,Al Hafeez Gardens,Lahore,4,3,1361.255
+House,9700000,Mangral Town,Rawalpindi,5,4,1905.757
+House,5700000,Rail View Housing Society,Rawalpindi,3,3,11434.542
+House,8200000,Adiala Road,Rawalpindi,3,4,2722.51
+House,4300000,Abdullahpur,Faisalabad,2,4,1361.255
+House,10500000,Bahria Town,Lahore,4,3,1361.255
+House,17000000,Sargodha Road,Faisalabad,5,4,2722.51
+House,18000000,G-15,Islamabad,5,5,1905.757
+Flat,7500000,E-11,Islamabad,2,2,1633.506
+House,23500000,North Karachi,Karachi,4,4,13068.048
+House,20000000,Satiana Road,Faisalabad,4,3,28586.355
+House,60000000,Canal Road,Faisalabad,7,6,5445.0
+House,15500000,Sargodha Road,Faisalabad,6,4,23413.586
+House,12000000,Bahria Town,Lahore,3,3,1361.255
+House,20000000,Shaheen Town,Islamabad,3,3,2722.51
+House,4500000,Simly Dam Road,Islamabad,3,3,1361.255
+House,30000000,Zia Colony,Faisalabad,7,5,4628.267
+House,11000000,Lahore Medical Housing Society,Lahore,3,3,1361.255
+House,6200000,Baghbanpura,Lahore,2,2,1089.004
+House,9000000,Military Accounts Housing Society,Lahore,3,3,1089.004
+House,24000000,Bahria Orchard,Lahore,3,4,5445.0
+House,31500000,Bin Qasim Town,Karachi,5,7,4356.016
+House,4200000,Sabzazar Scheme,Lahore,2,2,544.502
+House,14000000,Cantt,Lahore,5,4,2178.008
+Flat,3100000,Bahria Town Rawalpindi,Rawalpindi,1,2,1361.255
+House,16000000,Wapda City,Faisalabad,4,4,2722.51
+House,28000000,Satiana Road,Faisalabad,6,6,5445.0
+House,42500000,Bahria Town Rawalpindi,Rawalpindi,7,6,5445.0
+Flat,24000000,Cantt,Karachi,4,3,27769.602
+House,4500000,Lahore - Sheikhupura - Faisalabad Road,Faisalabad,2,5,9528.785
+House,12500000,Iqbal Park,Lahore,5,3,1633.506
+House,4200000,Dhoke Syedan,Rawalpindi,1,2,816.7529999999999
+House,7500000,Bahria Town Rawalpindi,Rawalpindi,3,3,1361.255
+House,38800000,DHA Defence,Lahore,6,5,5445.0
+House,21000000,Allama Iqbal Town,Lahore,5,4,2722.51
+House,9000000,Pakistan Intelligence Bureau Housing Society,Islamabad,4,4,1361.255
+Flat,6500000,Jinnah Avenue,Karachi,2,2,8984.283
+House,11000000,Madina Town,Faisalabad,4,4,1361.255
+House,11000000,Satiana Road,Faisalabad,5,4,14157.052
+House,13500000,FECHS,Islamabad,4,4,1905.757
+House,129000000,DHA Defence,Lahore,6,5,10890.0
+House,14200000,G-13,Islamabad,4,4,11979.043999999998
+Flat,2500000,Scheme 33,Karachi,2,2,9801.036
+House,14000000,Federal B Area,Karachi,2,2,13068.048
+House,18800000,Bahria Town Karachi,Karachi,3,3,2178.008
+House,4000000,Adiala Road,Rawalpindi,3,2,1361.255
+House,15500000,G-14,Islamabad,5,4,1089.004
+House,14500000,Allama Iqbal Town,Lahore,2,3,1361.255
+House,12000000,Gulistan Colony No 1,Faisalabad,3,3,15246.056
+House,19000000,DHA Defence,Islamabad,3,3,2722.51
+House,2850000,DHA Defence,Islamabad,2,2,1361.255
+House,9500000,Islampura,Lahore,3,4,9801.036
+Flat,56000000,Clifton,Karachi,4,4,46010.419
+House,8000000,Eden Gardens,Faisalabad,4,4,11979.043999999998
+House,5800000,Amin Town,Faisalabad,3,2,1089.004
+House,1700000,Hassan Goth,Karachi,2,2,8712.032
+Flat,9000000,North Nazimabad,Karachi,2,2,12795.797
+House,15000000,Scheme 33,Karachi,4,4,13068.048
+Flat,9900000,Bahria Town Rawalpindi,Rawalpindi,4,4,20146.574
+House,12900000,Defence Road,Lahore,3,4,1361.255
+House,25000000,Samanabad,Lahore,5,6,3811.514
+House,45500000,DHA Defence,Islamabad,6,5,5445.0
+House,4200000,People Colony,Rawalpindi,2,3,1361.255
+Flat,15000000,Askari,Lahore,3,3,2722.51
+House,5200000,Samarzar Housing Society,Rawalpindi,3,2,1361.255
+House,18000000,DHA 11 Rahbar,Lahore,4,4,2178.008
+House,14500000,I-10,Islamabad,3,3,18240.817
+House,27500000,Park View City,Islamabad,3,2,2722.51
+House,6000000,Millat Town,Faisalabad,2,2,2722.51
+Flat,10500000,DHA Defence,Islamabad,3,3,24774.841
+House,12000000,Jubilee Town,Lahore,5,5,1361.255
+House,2800000,Chakri Road,Rawalpindi,3,3,12251.294999999998
+Flat,3500000,North Karachi,Karachi,3,2,11979.043999999998
+House,22500000,Bahria Town Rawalpindi,Rawalpindi,5,5,2722.51
+House,20000000,State Life Housing Society,Lahore,5,4,2722.51
+House,30000000,Gulberg,Faisalabad,3,6,2722.51
+House,3200000,Raza Abad,Faisalabad,1,2,816.7529999999999
+Flat,5000000,Abul Hassan Isphani Road,Karachi,2,2,1089.004
+House,11500000,H-13,Islamabad,6,5,1361.255
+House,15000000,Peshawar Road,Rawalpindi,6,4,1905.757
+Flat,12000000,DHA Defence,Islamabad,3,3,24774.841
+House,4900000,Lahore - Sheikhupura - Faisalabad Road,Faisalabad,3,2,9801.036
+House,12500000,CBR Town,Islamabad,4,4,1905.757
+House,70000000,Cantt,Karachi,5,5,5445.0
+House,22000000,State Life Housing Society,Lahore,6,4,2722.51
+Flat,22000000,DHA Defence,Karachi,3,3,2178.008
+House,17000000,Eden Valley,Faisalabad,5,4,1905.757
+House,14500000,Soan Garden,Islamabad,5,5,2178.008
+House,79000000,F-10,Islamabad,5,5,5445.0
+House,17000000,Westridge,Rawalpindi,3,3,2722.51
+House,18000000,Gulfishan Colony,Faisalabad,3,5,2450.259
+House,11000000,Madina Town,Faisalabad,3,5,1361.255
+House,2800000,DHA Defence,Islamabad,2,2,1361.255
+House,40000000,DHA Defence,Lahore,7,5,5445.0
+House,11700000,Al Rehman Garden,Lahore,4,5,1633.506
+House,2700000,Daniyal Town,Faisalabad,3,3,816.7529999999999
+House,6300000,Muslim Town,Faisalabad,4,4,816.7529999999999
+House,10500000,Ghauri Town,Islamabad,6,6,1361.255
+House,13200000,North Karachi,Karachi,4,4,13068.048
+House,11800000,Eden Valley,Faisalabad,4,3,1361.255
+House,20000000,Lasani Garden,Faisalabad,8,4,1633.506
+House,13500000,Gulshan Abad,Rawalpindi,4,4,2722.51
+Flat,5250000,Kashmir Highway,Islamabad,1,1,9801.036
+House,120000000,F-11,Islamabad,8,7,5445.0
+House,8500000,Eden Gardens,Faisalabad,4,4,1361.255
+House,26000000,Scheme 33,Karachi,7,6,26136.096
+Flat,2400000,G-15,Islamabad,2,2,8439.780999999999
+House,54900000,Bahria Town Rawalpindi,Rawalpindi,7,6,5445.0
+Penthouse,4000000,Malir,Karachi,2,2,17424.064
+House,2200000,Sheikhupura Road,Lahore,2,2,816.7529999999999
+House,20000000,Bhogiwal,Lahore,3,4,2722.51
+Flat,3000000,D-17,Islamabad,3,3,16879.561999999998
+House,15000000,Gosha-e-Ahbab,Lahore,5,5,4356.016
+House,45000000,DHA Defence,Islamabad,6,5,5445.0
+Flat,10500000,G-15,Islamabad,3,3,18785.319
+Flat,11500000,Bahria Town Karachi,Karachi,3,3,2722.51
+House,8500000,Defence Road,Rawalpindi,4,4,1905.757
+Upper Portion,3500000,Federal B Area,Karachi,2,2,9801.036
+House,17500000,Bahria Town,Lahore,6,5,2722.51
+House,5000000,Tariqabad,Faisalabad,2,4,816.7529999999999
+House,20000000,Bahria Town Rawalpindi,Rawalpindi,5,5,2722.51
+House,13500000,State Life Housing Society,Lahore,3,3,1361.255
+House,12500000,Lahore Medical Housing Society,Lahore,4,4,1633.506
+Upper Portion,9000000,North Karachi,Karachi,3,3,13068.048
+Flat,6500000,Ichhra,Lahore,2,2,1361.255
+Flat,16000000,F-11,Islamabad,3,3,27769.602
+House,19000000,G-15,Islamabad,6,5,2178.008
+House,35000000,DHA Defence,Karachi,4,4,13068.048
+Flat,11500000,Gulshan-e-Iqbal Town,Karachi,3,3,18240.817
+House,90000000,F-8,Islamabad,5,4,5445.0
+House,20000000,Wapda Town,Lahore,6,5,2722.51
+Flat,9500000,Gulistan-e-Jauhar,Karachi,2,2,11979.043999999998
+House,24500000,CBR Town,Islamabad,6,6,3267.012
+House,8500000,Millat Town,Faisalabad,6,6,14429.302999999998
+House,25000000,Bahria Town,Lahore,8,6,3267.012
+Flat,5600000,Punjab Colony,Karachi,2,3,14429.302999999998
+House,15000000,DHA Defence,Lahore,4,3,1361.255
+House,5500000,Shaheen Town,Islamabad,3,2,1361.255
+Upper Portion,5500000,Mehmoodabad,Karachi,3,3,11979.043999999998
+House,24000000,Scheme 33,Karachi,5,6,26136.096
+Flat,9000000,Aisha Manzil,Karachi,2,2,10345.538
+House,20000000,Bahria Town,Lahore,6,5,2722.51
+House,4650000,Shahzad Colony,Faisalabad,5,5,816.7529999999999
+House,6000000,Dhoke Khabba,Rawalpindi,2,4,5989.521999999999
+House,42500000,Bahria Town,Islamabad,6,5,5445.0
+House,12000000,Royal Avenue,Islamabad,4,4,1361.255
+House,5500000,Shershah Colony - Raiwind Road,Lahore,4,3,816.7529999999999
+Flat,6800000,Bahria Town Karachi,Karachi,2,2,11434.542
+House,6000000,Samarzar Housing Society,Rawalpindi,3,3,1905.757
+House,15000000,Gulistan-e-Jauhar,Karachi,3,3,13068.048
+Upper Portion,5500000,Nazimabad,Karachi,2,2,1089.004
+Flat,8000000,E-11,Islamabad,2,2,1089.004
+House,9300000,Dhamyal Road,Rawalpindi,5,6,5445.0
+House,19500000,Bahria Town,Lahore,7,5,3267.012
+House,11000000,Peoples Colony No 1,Faisalabad,3,4,9528.785
+House,18000000,Bahria Town Rawalpindi,Rawalpindi,6,4,2722.51
+House,3600000,Nisar Colony,Faisalabad,2,3,6806.275
+House,27000000,Satellite Town,Rawalpindi,3,5,1905.757
+House,47500000,G-13,Islamabad,6,6,38659.642
+Farm House,15000000,B-17,Islamabad,1,1,5445.0
+House,11200000,Zaitoon Colony,Lahore,3,4,1361.255
+House,55000000,Gulberg,Lahore,5,5,5445.0
+House,4200000,Dhoke Khabba,Rawalpindi,2,2,544.502
+Flat,5000000,Gulshan-e-Iqbal Town,Karachi,2,3,1089.004
+House,15000000,CBR Town,Islamabad,5,4,2178.008
+House,24500000,G-13,Islamabad,6,6,1905.757
+House,21500000,Bahria Town Rawalpindi,Rawalpindi,5,4,2722.51
+House,11000000,Madina Town,Faisalabad,3,3,1361.255
+House,16000000,PWD Housing Scheme,Islamabad,4,4,2722.51
+House,36000000,Johar Town,Lahore,6,5,5445.0
+House,25000000,Bahria Town Rawalpindi,Rawalpindi,4,4,2722.51
+Flat,31000000,Cantt,Karachi,4,3,31036.614
+House,9000000,Adiala Road,Rawalpindi,2,2,2178.008
+House,15000000,Bahria Town Rawalpindi,Rawalpindi,5,5,2722.51
+Flat,5000000,Bahria Town Rawalpindi,Rawalpindi,2,2,11979.043999999998
+House,8500000,Wapda City,Faisalabad,4,3,1361.255
+House,12500000,Bahria Town,Lahore,4,3,1361.255
+House,15000000,G-13,Islamabad,5,3,11979.043999999998
+House,35000000,Gulshan-e-Iqbal Town,Karachi,3,3,26136.096
+House,32500000,G-15,Islamabad,8,6,5445.0
+House,12000000,Westridge,Rawalpindi,4,4,1361.255
+House,9000000,B-17,Islamabad,4,4,1361.255
+House,63000000,E-11,Islamabad,6,6,5445.0
+House,10000000,Peoples Colony No 2,Faisalabad,4,5,1089.004
+House,35000000,G-13,Islamabad,7,6,2722.51
+Flat,3550000,DHA Defence,Islamabad,2,2,9801.036
+House,13500000,Bahria Town Karachi,Karachi,3,3,2178.008
+House,11000000,Harchan Pura,Faisalabad,5,4,2178.008
+House,10500000,Bahria Town Rawalpindi,Rawalpindi,3,3,1361.255
+House,15000000,Bahria Town Rawalpindi,Rawalpindi,5,4,1905.757
+House,2900000,Jaranwala Road,Faisalabad,2,3,544.502
+House,38500000,DHA Defence,Lahore,5,4,2722.51
+House,4800000,Gulzar-e-Quaid Housing Society,Rawalpindi,4,4,8984.283
+House,5800000,Islamabad Highway,Rawalpindi,3,2,1361.255
+Flat,1250000,Labor Colony,Lahore,2,2,816.7529999999999
+Flat,7300000,Islamabad Expressway,Islamabad,2,2,8439.780999999999
+House,15500000,Bahria Town Karachi,Karachi,3,3,1633.506
+House,5000000,Four Season Housing,Faisalabad,4,3,816.7529999999999
+Flat,12000000,DHA Defence,Karachi,3,3,12795.797
+House,3500000,Kahna,Lahore,3,3,816.7529999999999
+House,12500000,Bahria Town,Lahore,4,3,2178.008
+House,8500000,Bani Gala,Islamabad,4,4,1361.255
+House,11500000,Bahria Town Rawalpindi,Rawalpindi,5,4,1361.255
+Flat,6500000,DHA Defence,Karachi,2,2,5989.521999999999
+House,3800000,Al Rehman Garden,Lahore,2,1,816.7529999999999
+House,17500000,Madina Town,Faisalabad,3,3,2722.51
+Flat,6000000,Scheme 33,Karachi,2,2,11979.043999999998
+House,5000000,Chakri Road,Rawalpindi,5,5,1361.255
+Flat,19000000,Airport,Karachi,4,4,37570.638
+House,2700000,Misryal Road,Rawalpindi,2,2,1089.004
+House,9800000,Bahria Town Rawalpindi,Rawalpindi,4,3,1361.255
+House,28000000,Bahria Town,Islamabad,5,4,2722.51
+House,160000000,DHA Defence,Karachi,7,5,5445.0
+Flat,30000000,Shahra-e-Faisal,Karachi,3,3,25319.343
+House,9000000,Satiana Road,Faisalabad,4,3,1361.255
+House,32500000,North Nazimabad,Karachi,8,7,2178.008
+Flat,47500000,Jamshed Town,Karachi,5,4,30764.363
+House,11000000,Samundari Road,Faisalabad,3,4,2722.51
+Farm House,88500000,Bani Gala,Islamabad,3,3,32670.0
+House,2300000,Afshan Colony,Rawalpindi,3,3,1089.004
+Flat,3600000,DHA Defence,Islamabad,2,2,9801.036
+House,16500000,Gulraiz Housing Scheme,Rawalpindi,5,5,2178.008
+House,23000000,Media Town,Rawalpindi,6,6,33759.124
+House,14500000,CBR Town,Islamabad,6,5,2178.008
+House,8500000,Adiala Road,Rawalpindi,4,3,2722.51
+House,4000000,Liaquat Colony,Rawalpindi,2,2,1633.506
+Flat,2350000,Bahria Town Rawalpindi,Rawalpindi,1,2,9528.785
+Flat,6000000,G-11,Islamabad,2,2,8439.780999999999
+House,15000000,EME Society,Lahore,3,3,1361.255
+Flat,23000000,Cutchi Memon Cooperative Housing Society,Karachi,3,3,22596.833
+House,50000000,Bahria Town,Islamabad,6,7,5445.0
+House,5500000,Kaleem Shaheed Colony No 2,Faisalabad,4,4,816.7529999999999
+House,14500000,Central Park Housing Scheme,Lahore,5,5,2722.51
+House,12000000,Gulraiz Housing Scheme,Rawalpindi,5,5,1361.255
+House,9500000,Samanabad,Faisalabad,4,6,1361.255
+Flat,6000000,Scheme 33,Karachi,2,2,11979.043999999998
+House,14500000,Bahria Town Rawalpindi,Rawalpindi,5,4,1905.757
+Flat,9000000,G-11,Islamabad,2,2,18785.319
+House,26500000,G-13,Islamabad,5,5,2178.008
+House,40000000,DHA Defence,Islamabad,5,5,5445.0
+House,43000000,DHA Defence,Lahore,6,5,5445.0
+House,36500000,DHA Defence,Karachi,4,4,1089.004
+House,41000000,DHA Defence,Islamabad,6,6,5445.0
+House,15000000,Bahria Town Rawalpindi,Rawalpindi,5,5,1905.757
+Farm House,11000000,Saddar Town,Karachi,4,2,13068.048
+Flat,7800000,Gulistan-e-Jauhar,Karachi,3,3,17424.064
+House,21000000,Soan Garden,Islamabad,6,8,4356.016
+House,6000000,Gadap Town,Karachi,2,2,9256.534
+House,12800000,B-17,Islamabad,5,4,2178.008
+House,7000000,Hilal Road,Faisalabad,3,2,1361.255
+House,6500000,Pir Wadhai,Rawalpindi,4,5,816.7529999999999
+House,45000000,DHA Defence,Lahore,6,5,5445.0
+House,12200000,Defence Road,Lahore,4,4,1361.255
+Flat,24000000,DHA Defence,Karachi,3,3,16879.561999999998
+House,9500000,Nemat Colony No 2,Faisalabad,5,4,1633.506
+House,42500000,Canal Road,Faisalabad,6,5,5445.0
+House,6200000,Gulzar-e-Quaid Housing Society,Rawalpindi,4,3,1361.255
+House,4200000,Bin Qasim Town,Karachi,4,4,11434.542
+House,30000000,DHA Defence,Lahore,5,4,3811.514
+House,13500000,Satiana Road,Faisalabad,6,5,2722.51
+House,21500000,Bahria Town,Lahore,6,5,2722.51
+Flat,2000000,Khayaban-e-Amin,Lahore,1,2,1361.255
+House,53500000,DHA Defence,Islamabad,6,5,5445.0
+House,14900000,Bahria Town Karachi,Karachi,3,3,16607.310999999998
+House,11000000,Bahria Town Rawalpindi,Rawalpindi,4,5,1361.255
+House,17000000,Gulistan-e-Jauhar,Karachi,4,4,13068.048
+House,9000000,Abdullahpur,Faisalabad,4,4,1361.255
+House,14500000,Bahria Town Karachi,Karachi,3,3,1633.506
+House,15500000,Canal Road,Faisalabad,5,4,22869.084
+House,5000000,Adiala Road,Rawalpindi,3,2,1361.255
+House,14000000,Bahria Town,Islamabad,3,3,1361.255
+Flat,4000000,Bahria Town,Islamabad,2,1,5717.271
+Flat,1900000,Bahria Town Rawalpindi,Rawalpindi,1,1,4900.518
+Flat,7500000,Cotton Export Cooperative Housing Society,Karachi,3,3,28314.104
+Flat,15000000,DHA Defence,Karachi,3,2,1089.004
+House,28600000,Scheme 33,Karachi,6,6,26136.096
+House,18500000,Bahria Town Rawalpindi,Rawalpindi,6,5,2722.51
+House,26000000,Johar Town,Lahore,6,5,2722.51
+House,9000000,Madina Gardens,Faisalabad,4,3,1905.757
+House,17000000,Johar Town,Lahore,5,5,1361.255
+House,87000000,Kashmir Highway,Islamabad,5,5,5445.0
+Flat,8500000,G-11,Islamabad,2,3,13340.299
+House,21000000,Bahria Town Karachi,Karachi,3,3,2178.008
+House,11000000,Canal Road,Faisalabad,4,3,1361.255
+House,8000000,Ghauri Town,Islamabad,4,4,1089.004
+House,26500000,Bahria Town Rawalpindi,Rawalpindi,5,4,3811.514
+House,160000000,DHA Defence,Karachi,3,6,10890.0
+Flat,7500000,Bani Gala,Islamabad,3,2,19329.821
+House,1300000,Punjab Govt. Servants Housing Foundation,Faisalabad,1,1,544.502
+House,12500000,DHA 11 Rahbar,Lahore,3,3,1361.255
+House,43500000,DHA Defence,Lahore,6,5,5445.0
+Flat,4000000,North Karachi,Karachi,2,3,8712.032
+House,5200000,Walton Road,Lahore,1,2,816.7529999999999
+House,30000000,Bani Gala,Islamabad,5,5,5445.0
+Flat,6200000,G-15,Islamabad,1,1,10073.286999999998
+House,20000000,D-12,Islamabad,4,4,1361.255
+House,5000000,204 Chak Road,Faisalabad,4,3,6806.275
+House,5700000,Shershah Colony - Raiwind Road,Lahore,3,3,816.7529999999999
+House,45000000,DHA Defence,Lahore,6,5,5445.0
+House,22800000,Media Town,Rawalpindi,6,6,3267.012
+House,15000000,Gulshan Abad,Rawalpindi,4,4,2722.51
+Flat,6300000,Bahria Town Karachi,Karachi,2,2,11434.542
+House,12000000,Bahria Town Rawalpindi,Rawalpindi,3,3,2178.008
+Flat,46000000,DHA Defence,Karachi,2,3,26408.347
+Flat,3800000,DHA Defence,Islamabad,2,2,816.7529999999999
+House,45000000,Gulraiz Housing Scheme,Rawalpindi,8,7,21780.0
+House,11500000,Park View Villas,Lahore,3,3,1361.255
+Flat,4500000,Shahrah-e-Pakistan,Karachi,2,2,11979.043999999998
+House,10500000,Bahria Town Rawalpindi,Rawalpindi,4,3,1361.255
+House,12000000,Adiala Road,Rawalpindi,6,6,1905.757
+House,115000000,Naval Housing Scheme,Karachi,5,5,3811.514
+House,46000000,DHA Defence,Lahore,6,5,5445.0
+House,21000000,Range Road,Rawalpindi,6,6,2722.51
+Flat,26000000,Gulshan-e-Iqbal Town,Karachi,4,4,24230.339
+House,10000000,Gulraiz Housing Scheme,Rawalpindi,4,4,1361.255
+House,21000000,Bahria Town Karachi,Karachi,3,3,2178.008
+Flat,2200000,Gulistan-e-Jauhar,Karachi,2,2,7623.027999999999
+House,6200000,Satiana Road,Faisalabad,4,3,13068.048
+House,70000000,Malir,Karachi,5,5,5445.0
+House,4200000,Chakra Road,Rawalpindi,3,3,14973.804999999998
+House,14000000,Ghausia Colony,Lahore,6,6,1361.255
+Flat,13000000,Bahria Town Karachi,Karachi,4,3,20691.076
+House,30000000,Askari 12,Rawalpindi,6,4,2722.51
+House,11500000,Canal Road,Faisalabad,4,3,1361.255
+House,18000000,Bahria Town,Lahore,7,5,2994.7609999999995
+Flat,2000000,Gulshan-e-Iqbal Town,Karachi,2,2,9801.036
+House,7000000,Saifabad,Faisalabad,3,4,1089.004
+House,6000000,Gulshan-e-Rafique,Faisalabad,3,3,816.7529999999999
+Flat,8700000,E-11,Islamabad,3,3,13068.048
+House,10500000,Bahria Town Rawalpindi,Rawalpindi,6,5,29675.359
+House,8000000,Lalazaar Garden,Lahore,3,3,816.7529999999999
+Flat,5400000,Bahria Town Karachi,Karachi,2,2,11434.542
+House,3800000,Sargodha Road,Faisalabad,3,2,6806.275
+House,9850000,Sadiqabad,Rawalpindi,5,6,1633.506
+House,28500000,DHA Defence,Lahore,5,4,2722.51
+House,22800000,Media Town,Rawalpindi,7,6,3267.012
+House,108000000,DHA Defence,Karachi,6,5,5445.0
+House,15000000,Allama Iqbal Town,Lahore,6,6,1361.255
+House,69500000,Malir,Karachi,5,5,5445.0
+Flat,8500000,Gulistan-e-Jauhar,Karachi,3,4,1633.506
+House,7500000,Dhamyal Road,Rawalpindi,4,4,2722.51
+House,7500000,Sodiwal,Lahore,3,6,816.7529999999999
+House,4700000,Chakri Road,Rawalpindi,3,4,1361.255
+House,5500000,Al Rehman Garden,Lahore,3,2,1361.255
+House,70000000,Gulshan-e-Iqbal Town,Karachi,8,7,31581.116
+House,7000000,Tulsa Road,Rawalpindi,4,3,15246.056
+House,27500000,Johar Town,Lahore,5,5,2722.51
+House,1400000,Ferozepur Road,Lahore,2,2,816.7529999999999
+House,23500000,Bahria Town Rawalpindi,Rawalpindi,6,5,2722.51
+House,6000000,Gulshan Rehman,Faisalabad,4,3,816.7529999999999
+House,11500000,Lalazar,Rawalpindi,4,4,2178.008
+House,38500000,DHA Defence,Lahore,7,6,5445.0
+House,13500000,Bahar Colony,Lahore,5,4,2994.7609999999995
+Flat,14500000,Askari,Lahore,3,3,2722.51
+House,3600000,Thokar Niaz Baig,Lahore,4,4,816.7529999999999
+Flat,4500000,Gulistan-e-Jauhar,Karachi,2,2,7895.278999999999
+Upper Portion,15500000,Gulistan-e-Jauhar,Karachi,3,5,3267.012
+House,12000000,Madina Town,Faisalabad,6,5,1905.757
+House,22500000,Allama Iqbal Town,Lahore,6,6,2722.51
+House,3800000,Samundari Road,Faisalabad,4,3,8712.032
+House,9000000,Chaklala Scheme,Rawalpindi,5,5,1361.255
+Flat,45000000,Civil Lines,Karachi,3,3,2178.008
+House,10500000,Westridge,Rawalpindi,4,4,1361.255
+Flat,3150000,North Nazimabad,Karachi,2,2,11434.542
+House,14000000,Bin Qasim Town,Karachi,6,6,13068.048
+House,20000000,Eden Valley,Faisalabad,5,5,21235.578
+House,25000000,Scheme 33,Karachi,6,6,26136.096
+House,8500000,Bahria Town Karachi,Karachi,3,3,1361.255
+House,6500000,Gulshan Abad,Rawalpindi,3,3,17696.315
+House,15500000,Bahria Town Karachi,Karachi,3,3,1633.506
+House,4000000,Samundari Road,Faisalabad,3,3,1361.255
+Flat,8000000,Bahria Town Rawalpindi,Rawalpindi,2,2,16879.561999999998
+House,25000000,Wapda City,Faisalabad,6,5,4083.765
+House,9500000,Dhok Kashmirian,Rawalpindi,4,4,816.7529999999999
+House,9000000,Soan Garden,Islamabad,3,2,1633.506
+House,17500000,Bahria Town,Lahore,5,4,2994.7609999999995
+House,11000000,Bahria Town Rawalpindi,Rawalpindi,4,3,1361.255
+Flat,20500000,DHA Defence,Karachi,3,3,19329.821
+House,150000000,F-7,Islamabad,6,6,5445.0
+House,10000000,Satiana Road,Faisalabad,5,4,1361.255
+House,25000000,G-13,Islamabad,6,5,2178.008
+House,15000000,Canal Road,Faisalabad,5,5,14973.804999999998
+Flat,5500000,D-17,Islamabad,2,2,11979.043999999998
+House,2800000,Adiala Road,Rawalpindi,1,2,8712.032
+House,20000000,Bahria Town Karachi,Karachi,3,3,2178.008
+Flat,6000000,Liaquat Avenue,Karachi,2,3,11434.542
+Flat,5000000,Gizri Road,Karachi,3,2,11434.542
+Lower Portion,35000000,Jamshed Town,Karachi,4,4,3267.012
+House,4200000,Airport Housing Society,Rawalpindi,3,2,1089.004
+Flat,2200000,H-13,Islamabad,2,2,544.502
+House,13000000,Narwala Road,Faisalabad,3,5,1633.506
+House,5550000,Gulshan-e-Ravi,Lahore,2,2,816.7529999999999
+House,12000000,Gulshan Abad,Rawalpindi,3,3,3539.263
+Flat,7000000,Nazimabad,Karachi,2,2,12795.797
+House,11000000,Al Noor Garden,Faisalabad,5,5,1361.255
+House,20000000,Westridge,Rawalpindi,4,5,5445.0
+House,16500000,Sitara Valley,Faisalabad,6,5,33759.124
+House,5000000,Ahmadabad,Faisalabad,3,4,816.7529999999999
+Flat,12000000,North Nazimabad,Karachi,2,2,16879.561999999998
+Upper Portion,2100000,Liaquatabad,Karachi,1,1,4900.518
+House,6500000,Ghauri Town,Islamabad,4,4,9801.036
+House,22500000,Eden,Lahore,4,4,2722.51
+House,12000000,Media Town,Rawalpindi,3,3,1361.255
+Flat,55000000,DHA Defence,Karachi,5,4,31853.367
+House,36000000,DHA Defence,Lahore,6,5,5445.0
+House,8500000,Bahria Town Rawalpindi,Rawalpindi,4,3,1361.255
+Flat,12600000,Bahria Town Karachi,Karachi,3,3,2722.51
+House,65000000,DHA Defence,Lahore,6,5,5445.0
+House,38500000,G-9,Islamabad,5,5,38659.642
+House,19000000,Dhoke Syedan,Rawalpindi,8,8,2178.008
+House,6700000,Bahria Town Rawalpindi,Rawalpindi,3,3,1361.255
+House,12500000,Bahria Town Karachi,Karachi,3,3,2178.008
+House,25000000,Madina Town,Faisalabad,7,6,2722.51
+Flat,13000000,Defence Road,Rawalpindi,2,2,2178.008
+House,7000000,Makkah Garden,Faisalabad,4,4,1089.004
+House,13000000,Kurri Road,Rawalpindi,3,3,2178.008
+Flat,9500000,Gulistan-e-Jauhar,Karachi,2,2,13884.801
+House,13500000,Rehmanabad,Rawalpindi,4,4,816.7529999999999
+Flat,16500000,DHA Defence,Islamabad,3,3,32125.618
+House,18500000,Airport Housing Society,Rawalpindi,4,3,5445.0
+House,41000000,Bahria Town Rawalpindi,Rawalpindi,7,8,5445.0
+House,3800000,Raza Abad,Faisalabad,2,3,6806.275
+House,12500000,DHA 11 Rahbar,Lahore,4,3,1361.255
+House,2800000,Jaranwala,Faisalabad,1,2,544.502
+House,27000000,G-11,Islamabad,5,5,15246.056
+Flat,5100000,DHA Defence,Islamabad,3,2,13340.299
+House,15000000,Allahabad Road,Rawalpindi,4,5,1905.757
+House,15000000,Airport Housing Society,Rawalpindi,6,5,2722.51
+House,125000000,F-11,Islamabad,6,10,10890.0
+Flat,3000000,G-15,Islamabad,2,2,7895.278999999999
+House,16000000,Green Avenue,Islamabad,6,5,1633.506
+Flat,12500000,Bahria Town Karachi,Karachi,3,3,2722.51
+House,8500000,Nawab Town,Lahore,5,4,1089.004
+House,9500000,Millat Town,Faisalabad,6,6,1905.757
+House,22500000,Bahria Town Rawalpindi,Rawalpindi,6,5,2722.51
+House,50000000,DHA Defence,Lahore,6,5,5445.0
+House,35000000,DHA Defence,Lahore,6,5,5445.0
+House,22000000,Bahria Town,Lahore,6,5,2722.51
+House,2700000,Adiala Road,Rawalpindi,2,2,816.7529999999999
+House,7500000,Khayaban-e-Quaid,Lahore,3,4,1361.255
+House,7000000,Makkah Garden,Faisalabad,4,4,1089.004
+House,12500000,Muslim Town,Faisalabad,6,6,1905.757
+Flat,20000000,F-11,Islamabad,3,3,35120.37899999999
+House,37000000,Kashmir Highway,Islamabad,3,3,26680.598
+House,20000000,Peoples Colony No 2,Faisalabad,6,6,20418.825
+House,8500000,Airport Housing Society,Rawalpindi,4,4,1361.255
+Flat,7200000,G-11,Islamabad,2,2,11979.043999999998
+Flat,11300000,Gulistan-e-Jauhar,Karachi,3,3,22869.084
+House,9000000,Eden Gardens,Faisalabad,4,3,1361.255
+House,18000000,Afshan Colony,Rawalpindi,6,6,2994.7609999999995
+Flat,4500000,North Nazimabad,Karachi,2,2,1089.004
+House,6500000,DHA Defence,Islamabad,3,3,2178.008
+House,3500000,Adiala Road,Rawalpindi,2,2,816.7529999999999
+Flat,5513000,Islamabad Highway,Islamabad,1,1,8984.283
+Flat,10200000,G-15,Islamabad,3,3,18785.319
+Flat,8700000,Bahria Town,Islamabad,3,2,17424.064
+House,30000000,Ghulam Mohammad Abad,Faisalabad,5,6,1905.757
+House,10500000,Bahria Town,Lahore,4,3,1361.255
+House,5800000,Bani Gala,Islamabad,2,2,1633.506
+House,4500000,Adiala Road,Rawalpindi,2,2,1089.004
+House,47000000,DHA Defence,Lahore,6,5,5445.0
+Flat,13500000,Gulistan-e-Jauhar,Karachi,3,3,17424.064
+House,9000000,Yousaf Colony,Rawalpindi,4,4,1089.004
+House,4800000,Bhara kahu,Islamabad,3,5,1361.255
+House,14000000,Naya Nazimabad,Karachi,5,5,17424.064
+House,44500000,DHA Defence,Lahore,6,5,5445.0
+House,9000000,Khayaban-e-Tanveer,Rawalpindi,5,5,1361.255
+House,23000000,Airport Housing Society,Rawalpindi,6,6,5445.0
+House,13000000,Chah Sultan,Rawalpindi,2,5,17696.315
+House,34000000,EME Society,Lahore,4,4,2722.51
+House,15000000,Dhok Paracha,Rawalpindi,4,4,1361.255
+Lower Portion,2300000,Eden,Lahore,1,2,816.7529999999999
+House,15000000,Bahria Town Rawalpindi,Rawalpindi,6,5,1905.757
+House,4900000,Satiana Road,Faisalabad,4,3,6806.275
+House,15000000,Muslim Town,Faisalabad,4,3,4356.016
+House,17500000,Bahria Town,Lahore,6,5,2722.51
+House,8800000,Bahria Town Rawalpindi,Rawalpindi,5,4,1361.255
+Upper Portion,4500000,Nazimabad,Karachi,2,2,1089.004
+House,10500000,Bahria Town,Lahore,4,3,1361.255
+Flat,5500000,Bahria Town Karachi,Karachi,2,2,1089.004
+Flat,4100000,DHA Defence,Islamabad,2,3,1361.255
+House,6000000,Jhangi Syedan,Islamabad,4,4,1361.255
+Flat,3300000,Canal Road,Faisalabad,1,1,6534.023999999999
+House,12000000,Awan Town,Rawalpindi,6,5,2722.51
+House,38000000,Johar Town,Lahore,8,8,5445.0
+House,3900000,Airport Housing Society,Rawalpindi,3,2,1089.004
+House,4000000,Manawala,Faisalabad,3,2,816.7529999999999
+House,15000000,Peshawar Road,Rawalpindi,5,6,1633.506
+House,10000000,Caltex Road,Rawalpindi,4,4,1361.255
+Flat,3800000,PWD Housing Scheme,Islamabad,1,1,7078.526
+House,7000000,Khalid Abad,Faisalabad,1,2,6806.275
+House,12600000,Gulshan-e-Lahore,Lahore,3,3,1361.255
+House,2800000,DHA Defence,Islamabad,2,2,1361.255
+House,18000000,Al-Jadeed Residency,Karachi,8,7,26136.096
+Flat,4200000,Gulshan-e-Iqbal Town,Karachi,2,2,8984.283
+House,2500000,Samundari Road,Faisalabad,1,2,6806.275
+Flat,19000000,DHA Defence,Karachi,3,3,20691.076
+Flat,3100000,DHA Defence,Islamabad,2,2,8439.780999999999
+Flat,13500000,G-11,Islamabad,2,2,15790.558
+House,37900000,G-9,Islamabad,6,6,38659.642
+Upper Portion,13000000,Cantt,Karachi,2,2,14429.302999999998
+House,7000000,Adiala Road,Rawalpindi,4,5,2178.008
+House,10000000,Canal Expressway,Faisalabad,4,4,1633.506
+House,11500000,Wapda City,Faisalabad,5,4,2722.51
+House,9500000,Sir Syed Town,Faisalabad,3,4,816.7529999999999
+House,12000000,Federal B Area,Karachi,2,2,13068.048
+House,10200000,Bahria Town,Lahore,3,3,1361.255
+Flat,20000000,F-10,Islamabad,3,3,25319.343
+House,21500000,Allama Iqbal Town,Lahore,2,4,1361.255
+Flat,9500000,DHA Defence,Karachi,2,2,11434.542
+House,11000000,Eden Orchard,Faisalabad,3,3,1361.255
+House,11500000,Bahria Town,Lahore,3,3,1361.255
+House,7000000,Adiala Road,Rawalpindi,3,3,1089.004
+House,24000000,Allama Iqbal Town,Lahore,6,5,2722.51
+House,7000000,Ghauri Town,Islamabad,4,2,1361.255
+House,12000000,Johar Town,Lahore,4,4,1361.255
+House,11500000,Nazimabad,Faisalabad,6,6,9256.534
+House,8800000,Bismillah Housing Scheme,Lahore,4,5,1361.255
+House,16000000,Marghzar Officers Colony,Lahore,4,4,25863.845
+House,9200000,Ghauri Town,Islamabad,6,5,1361.255
+Flat,2200000,Liaquatabad,Karachi,1,2,4900.518
+House,28000000,I-10,Islamabad,6,6,1905.757
+House,25000000,Bahria Town Rawalpindi,Rawalpindi,6,5,2722.51
+House,8400000,Bahria Town Rawalpindi,Rawalpindi,3,3,1361.255
+House,6500000,Dhandharan Chak 66 JB,Faisalabad,4,5,1361.255
+Flat,4100000,North Karachi,Karachi,2,2,7895.278999999999
+House,9000000,Samundari Road,Faisalabad,3,5,14157.052
+House,8200000,Adiala Road,Rawalpindi,5,5,1361.255
+House,28500000,DHA Defence,Lahore,4,3,2722.51
+House,9600000,Canal Expressway,Faisalabad,4,4,1361.255
+Flat,4500000,Liaquatabad,Karachi,2,2,7895.278999999999
+House,15900000,Sitara Valley,Faisalabad,5,4,2722.51
+House,13500000,Bahria Town Karachi,Karachi,5,4,3811.514
+House,5500000,Safari View Residencia,Rawalpindi,2,4,1633.506
+Upper Portion,1700000,Liaquatabad,Karachi,1,2,4900.518
+House,21500000,PWD Housing Scheme,Islamabad,6,6,3267.012
+Flat,45000000,DHA Defence,Karachi,3,3,26408.347
+House,21000000,Bahria Town Rawalpindi,Rawalpindi,6,5,2722.51
+House,9000000,Madina Town,Faisalabad,5,4,1361.255
+House,5300000,Raheem Gardens,Faisalabad,5,5,11162.291
+House,5000000,Mehmoodabad,Karachi,3,3,5989.521999999999
+House,25000000,Media Town,Rawalpindi,6,6,2722.51
+House,16000000,Lake City,Lahore,4,4,2722.51
+House,26500000,G-13,Islamabad,5,5,1905.757
+House,22500000,Canal Road,Faisalabad,6,5,2722.51
+House,45000000,DHA Defence,Lahore,6,5,5445.0
+House,15500000,Bahria Town Karachi,Karachi,3,3,2178.008
+House,12200000,DHA 11 Rahbar,Lahore,3,3,1361.255
+Flat,2800000,Bahria Town Rawalpindi,Rawalpindi,1,2,9528.785
+House,6300000,Al Faisal Town,Lahore,5,4,816.7529999999999
+House,11000000,Westridge,Rawalpindi,5,4,1361.255
+House,75000000,F-10,Islamabad,6,5,5445.0
+House,20000000,North Karachi,Karachi,4,4,13068.048
+House,15500000,Soan Garden,Islamabad,7,6,2722.51
+House,14500000,Johar Town,Lahore,5,5,1361.255
+House,9500000,Eden Gardens,Faisalabad,7,5,1361.255
+House,16000000,Margalla Town,Islamabad,5,5,1633.506
+Flat,8500000,North Nazimabad,Karachi,2,2,12795.797
+House,75000000,Gulshan-e-Iqbal Town,Karachi,10,8,4356.016
